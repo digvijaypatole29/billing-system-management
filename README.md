@@ -1,2 +1,2 @@
-# billing-system-management
-billing-system-management-project 
+# billing-management-system
+billing-management-system-project 
